@@ -1,0 +1,116 @@
+{
+ "bani": "Asa Di Vaar",
+ "bani_gurmukhi": "ਆਸਾ ਦੀ ਵਾਰ",
+ "source_audio": "asa_di_vaar.mp3 (original joined Sehaj Paath recording)",
+ "timing_file": "../asa_di_vaar.json",
+ "track_start_in_source": 0.0,
+ "total_duration": 6013.32,
+ "cut_rule": "pankti boundaries, each cut placed at the deepest silence in the inter-line gap",
+ "chunks": [
+  {
+   "file": "chunk01.mp3",
+   "global_start": 0.0,
+   "duration": 278.52
+  },
+  {
+   "file": "chunk02.mp3",
+   "global_start": 278.52,
+   "duration": 305.22
+  },
+  {
+   "file": "chunk03.mp3",
+   "global_start": 583.74,
+   "duration": 286.3
+  },
+  {
+   "file": "chunk04.mp3",
+   "global_start": 870.04,
+   "duration": 279.81
+  },
+  {
+   "file": "chunk05.mp3",
+   "global_start": 1149.85,
+   "duration": 298.28
+  },
+  {
+   "file": "chunk06.mp3",
+   "global_start": 1448.13,
+   "duration": 275.12
+  },
+  {
+   "file": "chunk07.mp3",
+   "global_start": 1723.25,
+   "duration": 271.5
+  },
+  {
+   "file": "chunk08.mp3",
+   "global_start": 1994.75,
+   "duration": 301.91
+  },
+  {
+   "file": "chunk09.mp3",
+   "global_start": 2296.66,
+   "duration": 220.61
+  },
+  {
+   "file": "chunk10.mp3",
+   "global_start": 2517.27,
+   "duration": 298.28
+  },
+  {
+   "file": "chunk11.mp3",
+   "global_start": 2815.55,
+   "duration": 303.101
+  },
+  {
+   "file": "chunk12.mp3",
+   "global_start": 3118.651,
+   "duration": 259.47
+  },
+  {
+   "file": "chunk13.mp3",
+   "global_start": 3378.121,
+   "duration": 288.06
+  },
+  {
+   "file": "chunk14.mp3",
+   "global_start": 3666.181,
+   "duration": 351.31
+  },
+  {
+   "file": "chunk15.mp3",
+   "global_start": 4017.491,
+   "duration": 283.87
+  },
+  {
+   "file": "chunk16.mp3",
+   "global_start": 4301.361,
+   "duration": 288.86
+  },
+  {
+   "file": "chunk17.mp3",
+   "global_start": 4590.221,
+   "duration": 276.92
+  },
+  {
+   "file": "chunk18.mp3",
+   "global_start": 4867.141,
+   "duration": 287.43
+  },
+  {
+   "file": "chunk19.mp3",
+   "global_start": 5154.571,
+   "duration": 302.1
+  },
+  {
+   "file": "chunk20.mp3",
+   "global_start": 5456.671,
+   "duration": 301.97
+  },
+  {
+   "file": "chunk21.mp3",
+   "global_start": 5758.641,
+   "duration": 254.68
+  }
+ ]
+}
