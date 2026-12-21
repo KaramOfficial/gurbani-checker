@@ -41,7 +41,9 @@ def num(x):
 
 
 def slim_line(l):
-    words = [[str(w["word"]), num(w.get("start")), num(w.get("end"))]
+    # a 4th element is the sung form where it differs from the written word
+    # (੫ → ਪੰਜਵਾ; a verse marker's refrain or repeated line), for Follow me
+    words = [[str(w["word"]), num(w.get("start")), num(w.get("end"))] + ([str(w["sung"])] if w.get("sung") else [])
              for w in (l.get("words") or []) if w and w.get("word") is not None]
     text = str(l.get("text") or " ".join(w[0] for w in words))
     start = num(l["start"]) if l.get("start") is not None else (words[0][1] if words else 0.0)
