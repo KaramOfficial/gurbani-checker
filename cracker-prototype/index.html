@@ -116,6 +116,8 @@
   var BANIS = [
     { id:'anand', name:'ਅਨੰਦੁ ਸਾਹਿਬ', sub:'Anand Sahib · 210 lines', kind:'anand',
       json:'https://karamofficial.github.io/gurbani-checker/data/anand-sahib/anand_sahib.json', audio:'https://karamofficial.github.io/gurbani-checker/data/anand-sahib/anand_sahib.mp3' },
+    { id:'japji', name:'ਜਪੁ ਜੀ ਸਾਹਿਬ', sub:'Japji Sahib · 385 lines', kind:'sections',
+      json:'https://karamofficial.github.io/gurbani-checker/data/japji-sahib/japji_sahib.json', audio:'https://karamofficial.github.io/gurbani-checker/data/japji-sahib/japji_sahib.mp3' },
     { id:'chaupai', name:'ਚੌਪਈ ਸਾਹਿਬ', sub:'Chaupai Sahib · 130 lines', kind:'sections',
       json:'https://karamofficial.github.io/gurbani-checker/data/chaupai-sahib/chaupai_sahib.json', audio:'https://karamofficial.github.io/gurbani-checker/data/chaupai-sahib/chaupai_sahib.mp3' },
     { id:'last5angs', name:'ਆਖਰੀ ੫ ਅੰਗ', sub:'Last 5 Angs · 1426–1430 · 205 lines', kind:'sections',
@@ -123,6 +125,8 @@
   ];
   var curBani = BANIS[0];
   try { var savedBani = localStorage.getItem('cracker-bani'); BANIS.forEach(function(b){ if (b.id === savedBani) curBani = b; }); } catch(e){}
+  // ?bani=japji opens straight on that Bani
+  try { var askedBani = new URLSearchParams(location.search).get('bani'); BANIS.forEach(function(x){ if (x.id === askedBani) curBani = x; }); } catch(e){}
   var words = [];       // {w, line, start, end}
   var lines = [];       // {text, firstWord, lastWord, paudi}
   var tracker = null;
