@@ -184,10 +184,541 @@
  "duration": 14860.487,
  "text_source": "Read Gurbani / Gursevak (readgurbani.com) vishraam text, exactly as in the Learn Shudh Gurbani app",
  "method": "V4 timestamps (2026-12-01): 7-stage forced-alignment pipeline (wav2vec2 CTC + IndicConformer Viterbi, per-word timings) run on the joined track in ~5-minute chunks and grafted back in place. Supersedes the V2 fixed timings.",
- "total_lines": 2027,
- "total_sections": 24,
- "total_words": 10462,
+ "total_lines": 2038,
+ "total_sections": 25,
+ "total_words": 10547,
  "sections": [
+  {
+   "section": "",
+   "start": 10.8,
+   "end": 155.0,
+   "lines": [
+    {
+     "ang": 262,
+     "line_in_ang": 2,
+     "start": 10.8,
+     "end": 13.24,
+     "text": "ਸਲੋਕੁ ॥",
+     "words": [
+      {
+       "word": "ਸਲੋਕੁ",
+       "start": 10.8,
+       "end": 13.24
+      }
+     ]
+    },
+    {
+     "ang": 262,
+     "line_in_ang": 3,
+     "start": 13.24,
+     "end": 25.1,
+     "text": "ਗੁਰਦੇਵ ਮਾਤਾ. ਗੁਰਦੇਵ ਪਿਤਾ; ਗੁਰਦੇਵ ਸੁਆਮੀ ਪਰਮੇਸੁਰਾ ॥",
+     "words": [
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 13.24,
+       "end": 14.63
+      },
+      {
+       "word": "ਮਾਤਾ.",
+       "start": 14.63,
+       "end": 16.22
+      },
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 16.22,
+       "end": 18.22
+      },
+      {
+       "word": "ਪਿਤਾ;",
+       "start": 18.22,
+       "end": 19.64
+      },
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 19.64,
+       "end": 21.69
+      },
+      {
+       "word": "ਸੁਆਮੀ",
+       "start": 21.69,
+       "end": 22.93
+      },
+      {
+       "word": "ਪਰਮੇਸੁਰਾ",
+       "start": 22.93,
+       "end": 25.1
+      }
+     ]
+    },
+    {
+     "ang": 262,
+     "line_in_ang": 4,
+     "start": 25.1,
+     "end": 38.95,
+     "text": "ਗੁਰਦੇਵ ਸਖਾ. ਅਗਿਆਨ ਭੰਜਨੁ; ਗੁਰਦੇਵ ਬੰਧਿਪ ਸਹੋਦਰਾ ॥",
+     "words": [
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 25.1,
+       "end": 27.43
+      },
+      {
+       "word": "ਸਖਾ.",
+       "start": 27.43,
+       "end": 28.8
+      },
+      {
+       "word": "ਅਗਿਆਨ",
+       "start": 28.8,
+       "end": 30.63
+      },
+      {
+       "word": "ਭੰਜਨੁ;",
+       "start": 30.63,
+       "end": 32.61
+      },
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 32.61,
+       "end": 34.75
+      },
+      {
+       "word": "ਬੰਧਿਪ",
+       "start": 34.75,
+       "end": 36.65
+      },
+      {
+       "word": "ਸਹੋਦਰਾ",
+       "start": 36.65,
+       "end": 38.95
+      }
+     ]
+    },
+    {
+     "ang": 262,
+     "line_in_ang": 5,
+     "start": 38.95,
+     "end": 52.86,
+     "text": "ਗੁਰਦੇਵ ਦਾਤਾ. ਹਰਿ ਨਾਮੁ ਉਪਦੇਸੈ; ਗੁਰਦੇਵ ਮੰਤੁ ਨਿਰੋਧਰਾ ॥",
+     "words": [
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 38.95,
+       "end": 40.57
+      },
+      {
+       "word": "ਦਾਤਾ.",
+       "start": 40.57,
+       "end": 41.96
+      },
+      {
+       "word": "ਹਰਿ",
+       "start": 41.96,
+       "end": 42.92
+      },
+      {
+       "word": "ਨਾਮੁ",
+       "start": 42.92,
+       "end": 44.63
+      },
+      {
+       "word": "ਉਪਦੇਸੈ;",
+       "start": 44.63,
+       "end": 46.72
+      },
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 46.72,
+       "end": 48.84
+      },
+      {
+       "word": "ਮੰਤੁ",
+       "start": 48.84,
+       "end": 50.62
+      },
+      {
+       "word": "ਨਿਰੋਧਰਾ",
+       "start": 50.62,
+       "end": 52.86
+      }
+     ]
+    },
+    {
+     "ang": 262,
+     "line_in_ang": 6,
+     "start": 52.86,
+     "end": 66.94,
+     "text": "ਗੁਰਦੇਵ ਸਾਂਤਿ. ਸਤਿ ਬੁਧਿ ਮੂਰਤਿ; ਗੁਰਦੇਵ ਪਾਰਸ ਪਰਸ ਪਰਾ ॥",
+     "words": [
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 52.86,
+       "end": 54.46
+      },
+      {
+       "word": "ਸਾਂਤਿ.",
+       "start": 54.46,
+       "end": 56.01
+      },
+      {
+       "word": "ਸਤਿ",
+       "start": 56.01,
+       "end": 57.14
+      },
+      {
+       "word": "ਬੁਧਿ",
+       "start": 57.14,
+       "end": 58.27
+      },
+      {
+       "word": "ਮੂਰਤਿ;",
+       "start": 58.27,
+       "end": 60.54
+      },
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 60.54,
+       "end": 62.64
+      },
+      {
+       "word": "ਪਾਰਸ",
+       "start": 62.64,
+       "end": 64.04
+      },
+      {
+       "word": "ਪਰਸ",
+       "start": 64.04,
+       "end": 65.34
+      },
+      {
+       "word": "ਪਰਾ",
+       "start": 65.34,
+       "end": 66.94
+      }
+     ]
+    },
+    {
+     "ang": 262,
+     "line_in_ang": 7,
+     "start": 66.94,
+     "end": 82.55,
+     "text": "ਗੁਰਦੇਵ ਤੀਰਥੁ. ਅੰਮ੍ਰਿਤ ਸਰੋਵਰੁ; ਗੁਰ ਗਿਆਨ ਮਜਨੁ ਅਪਰੰਪਰਾ ॥",
+     "words": [
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 66.94,
+       "end": 69.14
+      },
+      {
+       "word": "ਤੀਰਥੁ.",
+       "start": 69.14,
+       "end": 71.61
+      },
+      {
+       "word": "ਅੰਮ੍ਰਿਤ",
+       "start": 71.61,
+       "end": 73.19
+      },
+      {
+       "word": "ਸਰੋਵਰੁ;",
+       "start": 73.19,
+       "end": 75.7
+      },
+      {
+       "word": "ਗੁਰ",
+       "start": 75.7,
+       "end": 76.49
+      },
+      {
+       "word": "ਗਿਆਨ",
+       "start": 76.49,
+       "end": 77.75
+      },
+      {
+       "word": "ਮਜਨੁ",
+       "start": 77.75,
+       "end": 80.11
+      },
+      {
+       "word": "ਅਪਰੰਪਰਾ",
+       "start": 80.11,
+       "end": 82.55
+      }
+     ]
+    },
+    {
+     "ang": 262,
+     "line_in_ang": 8,
+     "start": 82.55,
+     "end": 97.13,
+     "text": "ਗੁਰਦੇਵ ਕਰਤਾ. ਸਭਿ ਪਾਪ ਹਰਤਾ; ਗੁਰਦੇਵ, ਪਤਿਤ ਪਵਿਤ ਕਰਾ ॥",
+     "words": [
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 82.55,
+       "end": 84.61
+      },
+      {
+       "word": "ਕਰਤਾ.",
+       "start": 84.61,
+       "end": 85.92
+      },
+      {
+       "word": "ਸਭਿ",
+       "start": 85.92,
+       "end": 87.14
+      },
+      {
+       "word": "ਪਾਪ",
+       "start": 87.14,
+       "end": 87.74
+      },
+      {
+       "word": "ਹਰਤਾ;",
+       "start": 87.74,
+       "end": 89.69
+      },
+      {
+       "word": "ਗੁਰਦੇਵ,",
+       "start": 89.69,
+       "end": 92.21
+      },
+      {
+       "word": "ਪਤਿਤ",
+       "start": 92.21,
+       "end": 94.24
+      },
+      {
+       "word": "ਪਵਿਤ",
+       "start": 94.24,
+       "end": 95.57
+      },
+      {
+       "word": "ਕਰਾ",
+       "start": 95.57,
+       "end": 97.13
+      }
+     ]
+    },
+    {
+     "ang": 262,
+     "line_in_ang": 9,
+     "start": 97.13,
+     "end": 112.39,
+     "text": "ਗੁਰਦੇਵ ਆਦਿ ਜੁਗਾਦਿ ਜੁਗੁ ਜੁਗੁ; ਗੁਰਦੇਵ ਮੰਤੁ. ਹਰਿ ਜਪਿ ਉਧਰਾ ॥",
+     "words": [
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 97.13,
+       "end": 98.76
+      },
+      {
+       "word": "ਆਦਿ",
+       "start": 98.76,
+       "end": 99.89
+      },
+      {
+       "word": "ਜੁਗਾਦਿ",
+       "start": 99.89,
+       "end": 101.73
+      },
+      {
+       "word": "ਜੁਗੁ",
+       "start": 101.73,
+       "end": 102.92
+      },
+      {
+       "word": "ਜੁਗੁ;",
+       "start": 102.92,
+       "end": 104.21
+      },
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 104.21,
+       "end": 106.39
+      },
+      {
+       "word": "ਮੰਤੁ.",
+       "start": 106.39,
+       "end": 108.21
+      },
+      {
+       "word": "ਹਰਿ",
+       "start": 108.21,
+       "end": 109.23
+      },
+      {
+       "word": "ਜਪਿ",
+       "start": 109.23,
+       "end": 110.63
+      },
+      {
+       "word": "ਉਧਰਾ",
+       "start": 110.63,
+       "end": 112.39
+      }
+     ]
+    },
+    {
+     "ang": 262,
+     "line_in_ang": 10,
+     "start": 112.39,
+     "end": 128.48,
+     "text": "ਗੁਰਦੇਵ ਸੰਗਤਿ. ਪ੍ਰਭ ਮੇਲਿ ਕਰਿ ਕਿਰਪਾ; ਹਮ ਮੂੜ ਪਾਪੀ. ਜਿਤੁ ਲਗਿ ਤਰਾ ॥",
+     "words": [
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 112.39,
+       "end": 114.28
+      },
+      {
+       "word": "ਸੰਗਤਿ.",
+       "start": 114.28,
+       "end": 116.18
+      },
+      {
+       "word": "ਪ੍ਰਭ",
+       "start": 116.18,
+       "end": 117.28
+      },
+      {
+       "word": "ਮੇਲਿ",
+       "start": 117.28,
+       "end": 118.82
+      },
+      {
+       "word": "ਕਰਿ",
+       "start": 118.82,
+       "end": 119.64
+      },
+      {
+       "word": "ਕਿਰਪਾ;",
+       "start": 119.64,
+       "end": 121.07
+      },
+      {
+       "word": "ਹਮ",
+       "start": 121.07,
+       "end": 122.16
+      },
+      {
+       "word": "ਮੂੜ",
+       "start": 122.16,
+       "end": 123.33
+      },
+      {
+       "word": "ਪਾਪੀ.",
+       "start": 123.33,
+       "end": 124.62
+      },
+      {
+       "word": "ਜਿਤੁ",
+       "start": 124.62,
+       "end": 125.78
+      },
+      {
+       "word": "ਲਗਿ",
+       "start": 125.78,
+       "end": 126.9
+      },
+      {
+       "word": "ਤਰਾ",
+       "start": 126.9,
+       "end": 128.48
+      }
+     ]
+    },
+    {
+     "ang": 262,
+     "line_in_ang": 11,
+     "start": 128.48,
+     "end": 145.8,
+     "text": "ਗੁਰਦੇਵ ਸਤਿਗੁਰੁ ਪਾਰਬ੍ਰਹਮੁ ਪਰਮੇਸਰੁ; ਗੁਰਦੇਵ ਨਾਨਕ. ਹਰਿ ਨਮਸਕਰਾ ॥੧॥",
+     "words": [
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 128.48,
+       "end": 130.33
+      },
+      {
+       "word": "ਸਤਿਗੁਰੁ",
+       "start": 130.33,
+       "end": 132.82
+      },
+      {
+       "word": "ਪਾਰਬ੍ਰਹਮੁ",
+       "start": 132.82,
+       "end": 135.62
+      },
+      {
+       "word": "ਪਰਮੇਸਰੁ;",
+       "start": 135.62,
+       "end": 138.36
+      },
+      {
+       "word": "ਗੁਰਦੇਵ",
+       "start": 138.36,
+       "end": 140.39
+      },
+      {
+       "word": "ਨਾਨਕ.",
+       "start": 140.39,
+       "end": 142.26
+      },
+      {
+       "word": "ਹਰਿ",
+       "start": 142.26,
+       "end": 143.59
+      },
+      {
+       "word": "ਨਮਸਕਰਾ",
+       "start": 143.59,
+       "end": 145.8
+      },
+      {
+       "word": "॥੧॥",
+       "start": 145.8,
+       "end": 145.8
+      }
+     ]
+    },
+    {
+     "ang": 262,
+     "line_in_ang": 12,
+     "start": 146.34,
+     "end": 155.0,
+     "text": "ਏਹੁ ਸਲੋਕੁ ਆਦਿ ਅੰਤਿ ਪੜਣਾ ॥",
+     "words": [
+      {
+       "word": "ਏਹੁ",
+       "start": 146.34,
+       "end": 147.43
+      },
+      {
+       "word": "ਸਲੋਕੁ",
+       "start": 147.43,
+       "end": 149.48
+      },
+      {
+       "word": "ਆਦਿ",
+       "start": 149.48,
+       "end": 150.72
+      },
+      {
+       "word": "ਅੰਤਿ",
+       "start": 150.72,
+       "end": 152.36
+      },
+      {
+       "word": "ਪੜਣਾ",
+       "start": 152.36,
+       "end": 155.0
+      }
+     ]
+    }
+   ]
+  },
   {
    "section": "Ashtpadi 1",
    "start": 155.03,
@@ -70916,5 +71447,6 @@
   "mean_argmax_agreement": 0.797,
   "note": "Aggregated from the per-Ang alignment diagnostics of the source Angs.",
   "v4_note": "V4 per-word timings grafted in place 2026-12-01 from chunk finals; pre-V4 file in data/backup/bani-original/."
- }
+ },
+ "text_note": "27 Dec 2026: the opening ਗੁਰਦੇਵ salok (Ang 262, sung before ਗਉੜੀ ਸੁਖਮਨੀ) added, from the Ang file; the 10 s before it is the end of the Ang's previous Bani and stays out."
 }
